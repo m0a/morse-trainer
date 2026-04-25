@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <pattern id="dots" x="0" y="0" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.5" fill="#1a2a48"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" fill="#0a1428"/>
+  <rect width="512" height="512" fill="url(#dots)"/>
+  <g fill="none" stroke="#e8f4ff" stroke-width="6" stroke-linecap="round">
+    <circle cx="160" cy="256" r="48"/>
+    <line x1="208" y1="256" x2="240" y2="256"/>
+    <rect x="240" y="220" width="120" height="72" rx="36"/>
+  </g>
+  <text x="256" y="420" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="600" fill="#ffd84d" letter-spacing="4">MORSE</text>
+</svg>
